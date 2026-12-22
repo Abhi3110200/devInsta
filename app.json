@@ -32,6 +32,19 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow devInsta to access your photos and videos so you can share them in posts."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow devInsta to access your camera to record reels.",
+          "microphonePermission": "Allow devInsta to access your microphone to record audio for reels."
+        }
       ]
     ],
     "experiments": {
